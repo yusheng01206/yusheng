@@ -906,7 +906,7 @@
           
           <div style="margin-bottom: 12px;">
             <label style="display: block; margin-bottom: 4px; font-size: 0.875rem; font-weight: 500; color: #333;">确认新密码</label>
-            <input type="password" id="confirmPassword" placeholder="请再次输入新密码" style="width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 0.875rem;">
+            <input type="password" id="confirmBookmarkPassword" placeholder="请再次输入新密码" style="width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 0.875rem;">
           </div>
           
           <div style="padding: 10px; background: #f5f7fa; border-radius: 4px; margin-top: 8px;">
@@ -1112,8 +1112,12 @@
       document.getElementById('categoryPerRow').value = bookmarkSettings.categoryPerRow;
       
       // 加载密码管理设置
+      document.getElementById('currentBookmarkPassword').value = '';
+      document.getElementById('bookmarkPassword').value = '';
+      document.getElementById('confirmBookmarkPassword').value = '';
+      document.getElementById('currentAdminPassword').value = '';
       document.getElementById('adminPassword').value = '';
-      document.getElementById('confirmPassword').value = '';
+      document.getElementById('confirmAdminPassword').value = '';
       
       document.getElementById('siteSettingsModal').classList.remove('modal-hide');
     }
